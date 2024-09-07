@@ -1,0 +1,191 @@
+<lexicon lang="pt-br">
+    <!-- vim: ft=xml:
+    -->
+
+# WBL_BUTTONS
+
+    <entry>
+            <base>SAVE</base>
+            <trans>Salvar</trans>
+    </entry>
+
+    <entry>
+            <base>PERFORM</base>
+            <trans>Executar</trans>
+    </entry>
+
+# WBL_PAGE_FIRST
+
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>E-mail WBL</trans>
+    </entry>
+
+    <entry>
+        <base>OPERATION_STATUS_REPORT</base>
+        <trans>Relatório de status da operação</trans>
+    </entry>
+
+    <entry>
+        <base>WBL_DESCRIPTION</base>
+        <trans>O tráfego de e-mail é escaneado e pode ser bloqueado devido a vários métodos de procura habilitados. Você pode usar este painel para  definir as listas Branca e Negra de e-mail.</trans>
+    </entry>
+
+    <entry>
+        <base>RBL_LIST_DESCRIPTION</base>
+        <trans>Listas RBL's são usadas para configurar DNSBL e RHSBL.</trans>
+    </entry>
+
+
+    <entry>
+        <base>RBL_LIST</base>
+        <trans>Lista RBL</trans>
+    </entry>
+
+    <entry>
+        <base>BLACK_LIST_DESCRIPTION</base>
+        <trans>Listas negras são usadas para rejeitar o tráfego de e-mail.</trans>
+    </entry>
+
+    <entry>
+        <base>BLACK_LIST</base>
+        <trans>Lista Negra</trans>
+    </entry>
+
+    <entry>
+        <base>WHITE_LIST_DESCRIPTION</base>
+        <trans>Listas Brancas são usadas para aceitar tráfego de e-mali.</trans>
+    </entry>
+
+    <entry>
+        <base>WHITE_LIST</base>
+        <trans>Lista Branca</trans>
+    </entry>
+
+# WBL_PAGE_BLACK
+
+    <entry>
+        <base>BLACK_TITLE</base>
+        <trans>Este servidor inclui suporte interno para que o admin defina o uso de Lista Negra, badhelo e badmailrom.</trans>
+    </entry>
+
+    <entry>
+        <base>DNSBL_DESCRIPTION</base>
+        <trans>DNSBL é uma abreviação para "DNS blacklist". É uma lista de endereços IP conhecidos como sendo de spammers.</trans>
+    </entry>
+
+    <entry>
+            <base>DNSBL_LABEL</base>
+            <trans>status da DNSBL</trans>
+    </entry>
+
+    <entry>
+        <base>RHSBL_DESCRIPTION</base>
+        <trans>RHSBL é uma abreviação para "Right Hand Side Blacklist". É uma lista de nomes de domínio conhecidos como serem spammers.</trans>
+    </entry>
+
+    <entry>
+            <base>RHSBL_LABEL</base>
+            <trans>status da RHSBL</trans>
+    </entry>
+
+    <entry>
+        <base>BADHELO_DESCRIPTION</base>
+        <trans>Checar uma mensagem HELO durante a conexão do host. Rejeitar qualquer uma que apareça in badhelo durante o estágio 'helo'.</trans>
+    </entry>
+
+    <entry>
+            <base>BADHELO_LABEL</base>
+            <trans>qpsmtpd badhelo</trans>
+    </entry>
+
+    <entry>
+        <base>BADMAILFROM_DESCRIPTION</base>
+        <trans>Verificar envelope para endereço do remetente. Rejeitar qualquer coisa (@host ou usuario@host) constante do badmailfrom durante o estagio 'mail'.</trans>
+    </entry>
+
+    <entry>
+        <base>BADMAILFROM_LABEL</base>
+        <trans>qmail badmailfrom</trans>
+    </entry>
+
+# WBL_PAGE_WHITELIST
+
+    <entry>
+        <base>WHITE_TITLE</base>
+        <trans>Use este painel para modificar as configurações de Lista Branca do seu servidor. Todas entradas serão habilitadas por padrão</trans>
+    </entry>
+
+    <entry>
+        <base>RRFH_LABEL</base>
+        <trans>Status das Listas Brancas</trans>
+    </entry>
+
+    <entry>
+        <base>WHITELISTHOSTS_DESCRIPTION</base>
+        <trans>Qualquer endereço IP listado em whitelisthosts será isentado de qualquer outra validação durante o estágio 'connect'.</trans>
+    </entry>
+
+    <entry>
+        <base>WHITELISTHOSTS_LABEL</base>
+        <trans>qpsmtpd whitelisthosts</trans>
+    </entry>
+
+    <entry>
+        <base>WHITELISTHELO_DESCRIPTION</base>
+        <trans>Qualquer host que emitir um HELO igual a uma entrada em whitelisthelo será isentado de qualquer outra validação durante o estagio 'helo'.</trans>
+    </entry>
+
+    <entry>
+        <base>WHITELISTHELO_LABEL</base>
+        <trans>qpsmtpd whitelisthelo</trans>
+    </entry>
+
+    <entry>
+        <base>WHITELISTSENDERS_DESCRIPTION</base>
+        <trans>Qualquer envelope do e-mail de remetente (@host ou usuario@dominio. host) correspondendo a uma entrada em whitelistsenders será isentado de qualquer outra validação durante o estágio 'mail'.</trans>
+    </entry>
+
+    <entry>
+        <base>WHITELISTSENDERS_LABEL</base>
+        <trans>qpsmtpd whitelistsenders</trans>
+    </entry>
+
+    <entry>
+        <base>WHITELISTFROM_DESCRIPTION</base>
+        <trans>Qualquer envelope do e-mail de remetente (*@host ou usuario@host) correspondendo a uma entrada em whitelist_from ficará isento de rejeição pelo spamassassin.</trans>
+    </entry>
+
+    <entry>
+        <base>WHITELISTFROM_LABEL</base>
+        <trans>spamassassin whitelist_from</trans>
+    </entry>
+    <entry>
+        <base>BLACKLISTFROM_LABEL</base>
+        <trans>spamassassin blacklist_from</trans>
+    </entry>
+        <entry>
+        <base>BLACKLISTFROM_DESCRIPTION</base>
+        <trans>Qualquer remetente de e-mail (*@host ou usuario@host) igual a uma entrada de Lista Negra  será rejeitado pelo spamassassin.</trans>
+    </entry>
+    <entry>
+        <base>SBLLIST_LABEL</base>
+        <trans>RHSBL (qpsmtpd SBLList)</trans>
+    </entry>
+    <entry>
+            <base>SBLLIST_DESCRIPTION</base>
+            <trans>RHS block list - 'right hand side' ou a lista do lado da mão certa é uma lista de servidores/domínios que será verificada contra os seguintes servidores</trans>
+    </entry>
+    <entry>
+        <base>RBLLIST_LABEL</base>
+        <trans>DNSBL Zones (qpsmtpd RBLList)</trans>
+    </entry>
+    <entry>
+        <base>RBLLIST_DESCRIPTION</base>
+        <trans>Lista de DNS Bloqueados - o endereços IP do remetente será verificado nos seguintes servidores</trans>
+    </entry>
+    <entry>
+         <base>RBL_TITLE</base>
+         <trans>Listas RBL (Real-time Blackhole Lists) são desligadas por padrão. Para ajudar a reduzir o SPAM você pode habilitar as RBLs aqui.</trans>
+     </entry>
+</lexicon>

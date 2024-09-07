@@ -1,0 +1,24 @@
+<div id='wbl_choice'>
+
+    % my $btn = l 'NEXT';
+    %= form_for '/wbl' => (method => 'POST') => begin
+	<p><span class=label>
+	%=l 'wbl_RBL_LIST_DESCRIPTION'
+	</span><br>
+
+	<span class=label>
+	%=l 'wbl_BLACK_LIST_DESCRIPTION'
+	</span><span class=data>
+	% param 'list' => $wbl_datas->{list} unless param 'list';
+	%= select_field 'list' => $c->get_wbllist(), class => 'input'
+	</span><br>
+
+	<span class=label>
+	%=l 'wbl_WHITE_LIST_DESCRIPTION'
+	</span></p>
+
+	<p><br>
+	%= submit_button "$btn", class => 'action'
+	</p>
+    %end
+</div>

@@ -1,0 +1,4 @@
+{
+    return ("whitelist") ;
+	 # for SME 8 and after RequireResolvableFromHost key is obsolete and always on
+}

@@ -1,0 +1,50 @@
+<div>
+    % my $btn = l 'SAVE';
+    %= form_for '/wbl2' => (method => 'POST') => begin
+
+	%= hidden_field 'trt' => $wbl_datas->{trt}
+
+	<h3>
+	%=l 'wbl_BLACK_LIST_DESCRIPTION'
+	</h3>
+	%=l 'wbl_BLACK_TITLE'
+
+	<p>
+	%=l 'wbl_BADHELO_DESCRIPTION'
+	<br><br><span class=label>
+	%=l 'wbl_BADHELO_LABEL'
+	</span><span class=data2>
+	%= text_area 'Badhelo' => (cols => 40) => begin
+	% for (@{ $c->get_badhelo() }) {
+%= $_
+	%}
+	%end
+	</span></p><br>
+
+	<p>
+	%=l 'wbl_BADMAILFROM_DESCRIPTION'
+	<br><br><span class=label>
+	%=l 'wbl_BADMAILFROM_LABEL'
+	</span><span class=data2>
+	%= text_area 'Badmailfrom' => (cols => 40) => begin
+	% for (@{ $c->get_badmailfrom() }) {
+%= $_
+	% }
+	%end
+	</span></p><br>
+
+	<p>
+	%=l 'wbl_BLACKLISTFROM_DESCRIPTION'
+	<br><br><span class=label>
+	%=l 'wbl_BLACKLISTFROM_LABEL'
+	</span><span class=data2>
+	%= text_area 'Blacklistfrom' => (cols => 40) => begin
+	% for (@{ $c->get_blacklistfrom() }) {
+%= $_
+	% }
+	%end
+	</span></p><br>
+
+	%= submit_button "$btn", class => 'action'
+    %end
+</div>

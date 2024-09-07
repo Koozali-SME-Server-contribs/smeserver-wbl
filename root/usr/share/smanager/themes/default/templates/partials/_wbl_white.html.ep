@@ -1,0 +1,65 @@
+<div>
+    % my $btn = l 'SAVE';
+    %= form_for '/wbl2' => (method => 'POST') => begin
+
+	%= hidden_field 'trt' => $wbl_datas->{trt}
+
+	<h3>
+	%=l 'wbl_WHITE_LIST_DESCRIPTION'
+	</h3>
+	%=l 'wbl_WHITE_TITLE'
+
+	<p>
+	%=l 'wbl_WHITELISTHOSTS_DESCRIPTION'
+	<br><br><span class=label>
+	%=l 'wbl_WHITELISTHOSTS_LABEL'
+	</span><span class=data2>
+	%= text_area 'Whitelisthosts' => (cols => 40) => begin
+	    % for (@{ $c->get_whitelisthosts() }) {
+%= $_
+	    %}
+	%end
+	</span></p><br>
+
+	<p>
+	%=l 'wbl_WHITELISTHELO_DESCRIPTION'
+	<br><br><span class=label>
+	%=l 'wbl_WHITELISTHELO_LABEL'
+	</span><span class=data2>
+	%= text_area 'Whitelisthelo' => (cols => 40) => begin
+	    % for (@{ $c->get_whitelisthelo() }) {
+%= $_
+	    % }
+	%end
+	</span></p><br>
+
+	<p>
+	%=l 'wbl_WHITELISTSENDERS_DESCRIPTION'
+	<br><br><span class=label>
+	%=l 'wbl_WHITELISTSENDERS_LABEL'
+	</span><span class=data2>
+	%= text_area 'Whitelistsenders' => (cols => 40) => begin
+	    % for (@{ $c->get_whitelistsenders() }) {
+%= $_
+	    % }
+	%end
+	</span>
+	</p>
+<br>
+	<p>
+	%=l 'wbl_WHITELISTFROM_DESCRIPTION'
+	<br><br>
+	<span class=label>
+	%=l 'wbl_WHITELISTFROM_LABEL'
+	</span><span class=data2>
+	%= text_area 'Whitelistfrom' => (cols => 40) => begin
+	    % for (@{ $c->get_whitelistfrom() }) {
+%= $_
+	    % }
+	%end
+	</span>
+	</p>
+<br>
+	%= submit_button "$btn", class => 'action'
+    %end
+</div>

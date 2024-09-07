@@ -1,0 +1,62 @@
+<div>
+
+    % my $btn = l 'SAVE';
+    %= form_for '/wbl2' => (method => 'POST') => begin
+
+	%= hidden_field 'trt' => $wbl_datas->{trt}
+
+<!--            # For URLList List
+#            my @ubllist = get_ubllist();
+#            $c->stash( ubllist => \@ubllist );  -->
+
+	<h3>
+	%=l 'wbl_RBL_LIST_DESCRIPTION'
+	</h3><br>
+	%=l 'wbl_RBL_TITLE'
+
+	<p>
+	%=l 'wbl_DNSBL_DESCRIPTION'
+	<br><span class=label>
+	%=l 'wbl_DNSBL_LABEL'
+	</span><span class=data2>
+	% param 'Dnsbl' => $wbl_datas->{dnsbl} unless param 'Dnsbl';
+	%= select_field 'Dnsbl' => [[(l 'ENABLED') => 'enabled'], [(l 'DISABLED') => 'disabled']], class => 'input'
+	</span></p>
+
+	<p>
+	%=l 'wbl_RBLLIST_DESCRIPTION'
+	<br><br><span class=label>
+	%=l 'wbl_RBLLIST_LABEL'
+	</span><span class=data2>
+	%= text_area 'Rbllist' => (cols => 40) => begin
+	% for ( @{$c->get_rbllist()} ) {
+%= $_
+	%}
+	%end
+	</span></p><br>
+
+	<p>
+	%=l 'wbl_RHSBL_DESCRIPTION'
+	<br><span class=label>
+	%=l 'wbl_RHSBL_LABEL'
+	</span><span class=data2>
+	% param 'Rhsbl' => $wbl_datas->{rhsbl} unless param 'Rhsbl';
+	%= select_field 'Rhsbl' => [[(l 'ENABLED') => 'enabled'], [(l 'DISABLED') => 'disabled']], class => 'input'
+	</span></p>
+
+	<p>
+	%=l 'wbl_SBLLIST_DESCRIPTION'
+	<br><br><span class=label>
+	%=l 'wbl_SBLLIST_LABEL'
+	</span><span class=data2>
+	%= text_area 'Sbllist' => (cols => 40) => begin
+	% for ( @{$c->get_sbllist()} ) {
+%= $_
+	% }
+	%end
+	</span></p><br>
+
+	%= submit_button "$btn", class => 'action'
+    %end
+
+</div>
