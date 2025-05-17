@@ -21,7 +21,7 @@ that appear in badhelo during the \'helo\' stage.',
 'wbl_BADHELO_LABEL' => 'qpsmtpd badhelo',
 'wbl_BADMAILFROM_DESCRIPTION' => 'Check envelope sender addresses. Reject any 
 that appear (@host or user@host) in badmailfrom during the \'mail\' stage.',
-'wbl_BADMAILFROM_LABEL' => 'qmail badmailfrom',
+'wbl_BADMAILFROM_LABEL' => 'qpsmtpd badmailfrom',
 'wbl_WHITE_TITLE' => 'Use this panel to modify your servers White List settings. All entries will be enabled by default',
 'wbl_RRFH_LABEL' => 'Whitelists status',
 'wbl_WHITELISTHOSTS_DESCRIPTION' => 'Any IP address listed in whitelisthosts will be exempted
