@@ -5,7 +5,7 @@
 
 <div id="module" class="module wbl-panel">
 
-    %if ($config->{debug} == 1) {
+    %if (config->{debug} == 1) {
 	<p>
 	%= dumper $c->current_route
 	%= dumper $wbl_datas
