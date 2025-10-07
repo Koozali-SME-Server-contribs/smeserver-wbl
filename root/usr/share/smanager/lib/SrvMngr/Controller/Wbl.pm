@@ -28,9 +28,9 @@ our @EXPORT_OK = qw(
 	get_contrib_routes
 	);
 
-our $db = esmith::ConfigDB->open() or die "Couldn't open ConfigDB\n";
-our $wdb = esmith::ConfigDB->open('wbl') or die "Couldn't open wbl dbase\n";
-our $sdb = esmith::ConfigDB->open('spamassassin') or die "Couldn't open spamassassin dbase\n";
+our $db = esmith::ConfigDB::UTF8->open() or die "Couldn't open ConfigDB::UTF8\n";
+our $wdb = esmith::ConfigDB::UTF8->open('wbl') or die "Couldn't open wbl dbase\n";
+our $sdb = esmith::ConfigDB::UTF8->open('spamassassin') or die "Couldn't open spamassassin dbase\n";
 
 
 sub main {
