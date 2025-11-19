@@ -2,7 +2,7 @@ Summary: E-mail white/black lists for SME Server
 %define name smeserver-wbl
 Name: %{name}
 %define version 11.0.0
-%define release 4
+%define release 5
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -26,6 +26,9 @@ qpsmtpd whitelist_soft /var/service/qpsmtpd/config/whitelisthosts whitelisthelo 
 spamassassin /etc/mail/spammassassin/local.cf whitelist_from
 
 %changelog
+* Wed Nov 19 2025 Vasarhelyi Zsolt <zsoltv@koozali.org> 11.0.0-5.sme
+- fix MULTIPLE_RPM_OWNERS [SME: 13294]
+
 * Tue Oct 07 2025 Brian Read <brianr@koozali.org> 11.0.0-4.sme
 - Add UTF8 and avoid potential DB caching problems [SME: 13209]
 

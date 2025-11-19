@@ -7,7 +7,6 @@ use File::Path;
 my $panel = "manager";
 panel_link("wbl", $panel);
 
-templates2events("/var/service/qpsmtpd/config/badmailfrom", "email-update");
 templates2events("/var/service/qpsmtpd/config/whitelisthelo", "email-update");
 templates2events("/var/service/qpsmtpd/config/whitelisthosts", "email-update");
 templates2events("/var/service/qpsmtpd/config/whitelistsenders", "email-update");
