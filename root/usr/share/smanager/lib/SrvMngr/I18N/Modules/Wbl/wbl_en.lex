@@ -40,3 +40,8 @@ from any further validation during the \'connect\' stage.',
 'wbl_RBLLIST_LABEL' => 'DNSBL Zones (qpsmtpd RBLList)',
 'wbl_RBLLIST_DESCRIPTION' => 'DNS Block List - senders IP address will be checked against the following servers',
 'wbl_RBL_TITLE' =>  'Real-time Blackhole Lists are disabled by default. To help reduce spam you can enable RBLs here.',
+
+# --- keys below auto-added by lex-to-po.pl: found via l()/maketext() in
+# controller/templates but missing from this file. Please verify wording. ---
+'XXXXXXX' => 'XXXXXXX',  # AUTO-ADDED, needs review -- found at Wbl.pm:119, Wbl.pm:139, Wbl.pm:160
+'wbl_ERROR_UPDATING' => 'wbl_ERROR_UPDATING',  # AUTO-ADDED, needs review -- found at Wbl.pm:381, Wbl.pm:453, Wbl.pm:553

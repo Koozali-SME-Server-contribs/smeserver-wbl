@@ -1,0 +1,128 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: smeserver-manager Wbl module\n"
+"POT-Creation-Date: 2026-11-26 11:00+0000\n"
+"PO-Revision-Date: 2026-11-26 11:00+0000\n"
+"Last-Translator: unassigned\n"
+"Language-Team: unassigned\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+
+msgid "XXXXXXX"
+msgstr "(en) XXXXXXX"
+
+msgid "wbl_BADHELO_DESCRIPTION"
+msgstr "Vérifie un message HELO livré par un hôte se connectant. Ceci refuse tout ceux qui apparaissent dans badhelo au moment de la phase 'helo'."
+
+msgid "wbl_BADHELO_LABEL"
+msgstr "qpsmtpd badhelo"
+
+msgid "wbl_BADMAILFROM_DESCRIPTION"
+msgstr "Vérifie l'adresse de l'expéditeur. Refuse tout ce qui apparaît (@hôte ou utilisateur@hôte) dans'badmailfrom' pendant la phase 'mail'"
+
+msgid "wbl_BADMAILFROM_LABEL"
+msgstr "qmail 'badmailfrom'"
+
+msgid "wbl_BLACKLISTFROM_DESCRIPTION"
+msgstr "Tout expéditeur d'un courriel (*@hôte ou utilisateur@hôte) correspondant à une entrée dans blacklist_from sera rejeté par spamassassin."
+
+msgid "wbl_BLACKLISTFROM_LABEL"
+msgstr "spamassassin blacklist_from"
+
+msgid "wbl_BLACK_LIST"
+msgstr "Liste noire"
+
+msgid "wbl_BLACK_LIST_DESCRIPTION"
+msgstr "Les listes noires sont utilisées pour refuser le trafic de courriels."
+
+msgid "wbl_BLACK_TITLE"
+msgstr "Ce serveur inclus un support intégré permettant à l'administrateur de définir des listes noires, badhelo et badmailfrom."
+
+msgid "wbl_DNSBL_DESCRIPTION"
+msgstr "DNSBL est une abréviation Anglaise pour \"Liste noire DNS\"."
+
+msgid "wbl_DNSBL_LABEL"
+msgstr "Statut DNSBL"
+
+msgid "wbl_ERROR_UPDATING"
+msgstr "(en) wbl_ERROR_UPDATING"
+
+msgid "wbl_FORM_TITLE"
+msgstr "WBL courriel"
+
+msgid "wbl_OPERATION_STATUS_REPORT"
+msgstr "Rapport d'état de l'opération"
+
+msgid "wbl_PERFORM"
+msgstr "Exécuter"
+
+msgid "wbl_RBLLIST_DESCRIPTION"
+msgstr "Liste de bloquage DNS -L'adresse IP des expéditeurs sera vérifiée à partir des serveurs suivants."
+
+msgid "wbl_RBLLIST_LABEL"
+msgstr "DNSBL Zones (qpsmtpd RBLList)"
+
+msgid "wbl_RBL_LIST"
+msgstr "Liste RBL"
+
+msgid "wbl_RBL_LIST_DESCRIPTION"
+msgstr "La liste RBL est utilisée pour ajuster DNSBL et RHSBL."
+
+msgid "wbl_RBL_TITLE"
+msgstr "Les listes noires en temps réel sont désactivés par défaut. Pour aider à réduire le spam vous pouvez activer les RBLs ici."
+
+msgid "wbl_RHSBL_DESCRIPTION"
+msgstr "RHSBL est une abréviation pour \"Right Hand Side Blacklist\"."
+
+msgid "wbl_RHSBL_LABEL"
+msgstr "Rapport d'état de RHSBL"
+
+msgid "wbl_RRFH_LABEL"
+msgstr "État des listes blanches"
+
+msgid "wbl_SAVE"
+msgstr "Sauvegarder"
+
+msgid "wbl_SBLLIST_DESCRIPTION"
+msgstr "Liste de blocage RHS - (Right Hand Side) des expéditeurs hôte / domaine sera vérifié contre les serveurs suivants"
+
+msgid "wbl_SBLLIST_LABEL"
+msgstr "RHSBL (qpsmtpd SBLList)"
+
+msgid "wbl_WBL_DESCRIPTION"
+msgstr "Le trafic courriel est scanné et peut être bloqué en raison des différentes méthodes de dépistage activées. Vous pouvez utiliser ce panneau pour définir les listes blanches / noires de courriels."
+
+msgid "wbl_WHITELISTFROM_DESCRIPTION"
+msgstr "Tout expéditeur d'un courriel (*@hôte ou utilisateur@hôte) correspondant à une entrée dans whitelist_from sera exempté d'un rejet par spamassassin."
+
+msgid "wbl_WHITELISTFROM_LABEL"
+msgstr "spamassassin whitelist_from"
+
+msgid "wbl_WHITELISTHELO_DESCRIPTION"
+msgstr "Tout hôte qui émet un HELO correspondant à une entrée dans whitelisthelo sera exempté de toute autre validation pendant la phase 'helo'"
+
+msgid "wbl_WHITELISTHELO_LABEL"
+msgstr "qpsmtpd whitelisthelo"
+
+msgid "wbl_WHITELISTHOSTS_DESCRIPTION"
+msgstr "Toute IP présente dans whitelisthosts sera exemptée de toutes validations supplémentaires pendant la phase 'connexion'"
+
+msgid "wbl_WHITELISTHOSTS_LABEL"
+msgstr "Qpsmtpd whitelisthosts"
+
+msgid "wbl_WHITELISTSENDERS_DESCRIPTION"
+msgstr "Tout expéditeur d'un courriel (hôte.domaine ou utilisateur@hôte.domaine) correspondant à une entrée dans la liste blanche des expéditeurs (whitelistsenders) sera exempté de toutes validations supplémentaires durant la phase 'mail'."
+
+msgid "wbl_WHITELISTSENDERS_LABEL"
+msgstr "qpsmtpd whitelistsenders"
+
+msgid "wbl_WHITE_LIST"
+msgstr "Liste blanche"
+
+msgid "wbl_WHITE_LIST_DESCRIPTION"
+msgstr "Les listes blanches sont utilisées pour accepter le trafic de courriels."
+
+msgid "wbl_WHITE_TITLE"
+msgstr "Utilisez cette page pour modifier les paramètres de liste blanche de de votre serveur. Toutes les entrées seront activées par default"

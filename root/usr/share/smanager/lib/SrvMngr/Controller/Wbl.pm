@@ -28,15 +28,17 @@ our @EXPORT_OK = qw(
 	get_contrib_routes
 	);
 
-our $db = esmith::ConfigDB::UTF8->open() or die "Couldn't open ConfigDB::UTF8\n";
-our $wdb = esmith::ConfigDB::UTF8->open('wbl') or die "Couldn't open wbl dbase\n";
-our $sdb = esmith::ConfigDB::UTF8->open('spamassassin') or die "Couldn't open spamassassin dbase\n";
-
+my $db;
+my $wdb;
+my $sdb;
 
 sub main {
 
     my $c = shift;
     $c->app->log->info($c->log_req);
+	$db = esmith::ConfigDB::UTF8->open() or die "Couldn't open ConfigDB::UTF8\n";
+	$wdb = esmith::ConfigDB::UTF8->open('wbl') or die "Couldn't open wbl dbase\n";
+	$sdb = esmith::ConfigDB::UTF8->open('spamassassin') or die "Couldn't open spamassassin dbase\n";
 
     my %wbl_datas = ();
     my $title = $c->l('wbl_FORM_TITLE');
@@ -54,6 +56,9 @@ sub do_display {
     $c->app->log->info($c->log_req);
 
     my $trt = $c->param('list') || 'CHOICE';
+	$db = esmith::ConfigDB::UTF8->open() or die "Couldn't open ConfigDB::UTF8\n";
+	$wdb = esmith::ConfigDB::UTF8->open('wbl') or die "Couldn't open wbl dbase\n";
+	$sdb = esmith::ConfigDB::UTF8->open('spamassassin') or die "Couldn't open spamassassin dbase\n";
 
     my %wbl_datas = ();
     my $title = $c->l('wbl_FORM_TITLE');
@@ -94,6 +99,9 @@ sub do_update {
 
     my $c = shift;
     $c->app->log->info($c->log_req);
+	$db = esmith::ConfigDB::UTF8->open() or die "Couldn't open ConfigDB::UTF8\n";
+	$wdb = esmith::ConfigDB::UTF8->open('wbl') or die "Couldn't open wbl dbase\n";
+	$sdb = esmith::ConfigDB::UTF8->open('spamassassin') or die "Couldn't open spamassassin dbase\n";
 
     my %wbl_datas = ();
     my ($res, $result) = "";
@@ -550,4 +558,3 @@ sub create_modify_white {
 
 
 1;
-
