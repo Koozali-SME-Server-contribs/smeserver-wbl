@@ -32,7 +32,7 @@ spamassassin /etc/mail/spammassassin/local.cf whitelist_from
 - Add in po files [SME: 13867]
 
 * Wed Nov 19 2025 Vasarhelyi Zsolt <zsoltv@koozali.org> 11.0.0-5.sme
-- Add in po files MULTIPLE_RPM_OWNERS [SME: 13294]
+- fix MULTIPLE_RPM_OWNERS [SME: 13294]
 
 * Tue Oct 07 2025 Brian Read <brianr@koozali.org> 11.0.0-4.sme
 - Add UTF8 and avoid potential DB caching problems [SME: 13209]
@@ -46,7 +46,7 @@ spamassassin /etc/mail/spammassassin/local.cf whitelist_from
 * Sat May 17 2025 Brian Read <brianr@koozali.org> 11.0.0-1.sme
 - Fix $config-> to confg-> in template [SME: 12908]
 
-* Sun Sep 08 2024 Add in po files-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 0.5.0-11.sme
+* Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 0.5.0-11.sme
 - Fix e-smith references in smeserver-wbl [SME: 12732]
 
 * Sat Sep 07 2024 cvs2git.sh aka Brian Read <brianr@koozali.org> 0.5.0-10.sme
@@ -64,20 +64,20 @@ spamassassin /etc/mail/spammassassin/local.cf whitelist_from
 - apply smeserver-wbl-0.5.0-locale-2024-02-25 
 
 * Sun Apr 17 2022 Jean-Philippe Pialasse <tests@pialasse.com> 0.5.0-7.sme
-- Add in po files multiple rpm owned files [SME: 11678]
-- Add in po files long update time [SME: 11955]
+- fix multiple rpm owned files [SME: 11678]
+- fix long update time [SME: 11955]
 
 * Wed Jan 05 2022 Brian Read <brianr@bjsystems.co.uk> 0.5.0-6.sme
 - Add in class def in overall div in ep file [SME: 11828]
 
 * Wed Sep 08 2021 Terry Fage <tfage@yahoo.com.au> 0.5.0-5.sme
-- Add in po files reference update in server manager [SME: 11687]
+- fix reference update in server manager [SME: 11687]
 
 * Wed Aug 25 2021 Terry Fage <tfage@yahoo.com.au> 0.5.0-4.sme
 - apply locale 2021-08-25 patch
 
 * Mon Mar 15 2021 Jean-Philippe Pialasse <tests@pialasse.com> 0.5.0-3.sme
-- Add in po files reference to spamd and panel link [SME: 10948]
+- fix reference to spamd and panel link [SME: 10948]
 
 * Sat Nov  28 2020 Michel Begue <mab974@gmail.com> 0.5.0-02.sme
 - Back to compatibility with e-smith-manager [SME: 10948]
@@ -91,25 +91,7 @@ spamassassin /etc/mail/spammassassin/local.cf whitelist_from
 
 %build
 perl createlinks
-# And compile the po files for easy interpretation by I18N in server manager
-for potfile in root/usr/share/smanager/lib/SrvMngr/I18N/po/*/*.pot;
-do
-    #echo "potfile:"$potfile
-    moddir=$(dirname "$potfile")
-    module=$(basename "$potfile" .pot)
-	moduleLC=$(echo "$module" | tr 'A-Z' 'a-z')
-    #echo "moddir:"$moddir" module:"$module" moduleLC:"$moduleLC
-    for pofile in $moddir/*.po; do
-        [ -e "$pofile" ] || continue
-        echo "pofile:"${pofile}
-        lang=$(basename "$pofile" .po)
-        #echo "lang:"$lang
-        install -d "${moddir}/${lang}/LC_MESSAGES"
-        #mkdir -p "${moddir}/${lang}/LC_MESSAGES"
-        msgfmt --check -o "${moddir}/${lang}/LC_MESSAGES/${moduleLC}.mo" "$pofile"
-        echo "module:"$(find "${moddir}/${lang}" -name '*.mo')
-    done
-done
+
 
 %install
 rm -rf $RPM_BUILD_ROOT
